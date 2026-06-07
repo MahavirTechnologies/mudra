@@ -1,0 +1,33 @@
+# Dependencies
+/vendor/
+
+# Composer
+composer.lock
+/auth.json
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+
+# IDE & editors
+.idea/
+.vscode/
+.zed/
+.nova/
+.phpactor.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+/build
